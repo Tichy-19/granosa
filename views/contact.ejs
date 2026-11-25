@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | GRANOSA Enterprises</title>
+  <meta name="description" content="Get in touch with GRANOSA Enterprises. Contact us for enquiries and assistance.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/navbar.css">
+  <link rel="stylesheet" href="/css/contact.css">
+  <link rel="stylesheet" href="/css/footer.css">
+</head>
+
+<body class="contact-page">
+
+  <%- include('partials/navbar') %>
+
+  <main>
+
+    <!-- CONTACT INTRO -->
+    <section class="contact-hero">
+      <div class="contact-container">
+        <p class="contact-eyebrow">
+          <span></span> CONTACT GRANOSA
+        </p>
+
+        <h1>
+          Let's start a
+          <em>conversation.</em>
+        </h1>
+
+        <div class="contact-hero-bottom">
+          <p>
+            Whether you have a question, need assistance or would like
+            to learn more about our services, we're ready to hear from you.
+          </p>
+
+          <a href="#contact-details" class="contact-scroll-link">
+            GET IN TOUCH
+            <i class="bi bi-arrow-down-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-hero-index">
+        GRANOSA ENTERPRISES <span>/</span> CONTACT
+      </div>
+    </section>
+
+
+    <!-- CONTACT DETAILS AND FORM -->
+    <section class="contact-main" id="contact-details">
+      <div class="contact-container">
+
+        <div class="contact-section-heading">
+          <div>
+            <p class="contact-eyebrow dark-eyebrow">
+              <span></span> WE'D LIKE TO HEAR FROM YOU
+            </p>
+            <h2>How can we <em>help?</em></h2>
+          </div>
+
+          <p class="contact-heading-description">
+            Reach out to our team using the details below or send us
+            a message through the enquiry form.
+          </p>
+        </div>
+
+        <div class="contact-content">
+
+          <!-- CONTACT INFORMATION -->
+          <div class="contact-information">
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <i class="bi bi-geo-alt"></i>
+              </div>
+
+              <div>
+                <h3>Our location</h3>
+                <p>Kabwe Town, Central Province, Zambia</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <i class="bi bi-telephone"></i>
+              </div>
+
+              <div>
+                <h3>Phone</h3>
+                <p>Business contact number to be added</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <i class="bi bi-envelope"></i>
+              </div>
+
+              <div>
+                <h3>Email</h3>
+                <p>Business email address to be added</p>
+              </div>
+            </div>
+
+            <div class="contact-note">
+              <span>GRANOSA ENTERPRISES</span>
+              <p>
+                Building meaningful financial relationships through
+                accessibility, transparency and responsible service.
+              </p>
+            </div>
+
+          </div>
+
+
+          <!-- ENQUIRY FORM -->
+          <div class="contact-form-wrapper">
+            <div class="contact-form-heading">
+              <p class="contact-form-label">SEND AN ENQUIRY</p>
+              <h3>Tell us what's on your mind.</h3>
+              <p>Complete the form below and we'll be glad to hear from you.</p>
+            </div>
+
+            <form class="contact-form" action="#" method="POST">
+
+              <div class="contact-form-row">
+                <div class="contact-field">
+                  <label for="contactName">Full name</label>
+                  <input
+                    type="text"
+                    id="contactName"
+                    name="name"
+                    placeholder="Your full name"
+                    required
+                  >
+                </div>
+
+                <div class="contact-field">
+                  <label for="contactEmail">Email address</label>
+                  <input
+                    type="email"
+                    id="contactEmail"
+                    name="email"
+                    placeholder="you@example.com"
+                    required
+                  >
+                </div>
+              </div>
+
+              <div class="contact-field">
+                <label for="contactPhone">Phone number</label>
+                <input
+                  type="tel"
+                  id="contactPhone"
+                  name="phone"
+                  placeholder="+260 ..."
+                >
+              </div>
+
+              <div class="contact-field">
+                <label for="contactSubject">Subject</label>
+                <select id="contactSubject" name="subject" required>
+                  <option value="" selected disabled>Select an enquiry subject</option>
+                  <option value="General enquiry">General enquiry</option>
+                  <option value="Loan enquiry">Loan enquiry</option>
+                  <option value="Business enquiry">Business enquiry</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div class="contact-field">
+                <label for="contactMessage">Your message</label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="contact-submit">
+                Send message
+                <i class="bi bi-arrow-up-right"></i>
+              </button>
+
+              <p class="contact-form-disclaimer">
+                Your information will be used only to respond to your enquiry.
+              </p>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- LOCATION / MAP -->
+    <section class="contact-location">
+      <div class="contact-container">
+
+        <div class="contact-location-heading">
+          <div>
+            <p class="contact-eyebrow dark-eyebrow">
+              <span></span> FIND US
+            </p>
+            <h2>Our location in <em>Kabwe.</em></h2>
+          </div>
+
+          <p>
+            GRANOSA Enterprises is based in Kabwe Town,
+            Central Province, Zambia.
+          </p>
+        </div>
+
+        <div class="contact-map">
+          <iframe
+            src="https://maps.google.com/maps?q=Kabwe%2C%20Zambia&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            title="Map showing Kabwe Town, Zambia"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <div class="contact-map-caption">
+          <span><i class="bi bi-geo-alt-fill"></i> KABWE TOWN, ZAMBIA</span>
+          <a href="https://www.google.com/maps/search/?api=1&query=Kabwe%2C+Zambia" target="_blank" rel="noopener noreferrer">
+            Open in Google Maps
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <%- include('partials/footer') %>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
